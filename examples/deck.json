@@ -1,0 +1,79 @@
+{
+  "slides": [
+    {"type": "cover", "label": "Laporan Internal · Maret 2026", "title": "Laporan Mingguan", "title2": "Pemasaran Online",
+     "scope": "Apa yang terjadi minggu lalu (2–8 Maret), empat hari pertama minggu ini (9–12 Maret), dan prioritas sampai rapat berikutnya.",
+     "meeting": "Rapat Jumat, 13 Maret 2026"},
+
+    {"type": "summary", "kicker": "Ringkasan · Pencapaian", "h1": "Marketplace dan website tumbuh minggu ini;", "h2": "yang perlu diperbaiki cuma satu iklan.",
+     "wins": [
+       {"value": "6,20×", "label": "ROAS marketplace 9–12 Mar", "title": "Marketplace jualan", "detail": "Omzet Rp9.450.000 dari 61 order (angka Meta). Katalog semua produk ROAS 9,8×."},
+       {"value": "3×", "label": "Omzet reguler / hari", "title": "Produk reguler tumbuh", "detail": "Tanpa event pun, omzet website per hari naik dari Rp150.000 ke Rp450.000."},
+       {"value": "76%", "label": "Order dibayar", "title": "Checkout baru bekerja", "detail": "Naik dari 58% sejak checkout baru live. Order expired turun dari 42 ke 24 per 100."},
+       {"value": "Rp64.000", "label": "Biaya / lead B2B", "title": "Lead B2B lebih murah", "detail": "Turun dari Rp98.000. 4 lead minta 50+ pcs."}
+     ],
+     "issues": [{"title": "Iklan Video Lama masih jalan", "detail": "Rp180.000 dalam 3 minggu, 0 order. Sudah diputuskan stop, tapi masih tayang."}]},
+
+    {"type": "results", "kicker": "Marketplace · Hasil", "h1": "Marketplace jualan, ROAS 6,20× minggu ini:", "h2": "naikkan katalog setelah dicek.",
+     "tiles": [{"label": "Omzet 2–12 Mar (Meta)", "value": "Rp15.300.000"}, {"label": "ROAS 9–12 Mar", "value": "6,20×", "tone": "good"}, {"label": "CPA 9–12 Mar", "value": "Rp24.800", "tone": "good"}],
+     "table": {"periods": ["23 Feb–1 Mar", "2–8 Mar", "9–12 Mar*"], "rows": [
+       {"metric": "Omzet (Meta)", "values": ["Rp4.100.000", "Rp5.850.000", "Rp9.450.000"], "meaning": "▲ naik", "tone": "good"},
+       {"metric": "Spend iklan", "values": ["Rp1.200.000", "Rp1.300.000", "Rp1.520.000"], "meaning": "Stabil per hari", "tone": "neutral"},
+       {"metric": "ROAS", "values": ["3,42×", "4,50×", "6,20×"], "meaning": "▲ makin efisien", "tone": "good"},
+       {"metric": "CPA per order", "values": ["Rp40.000", "Rp32.500", "Rp24.900"], "meaning": "▼ makin murah", "tone": "good"},
+       {"metric": "Order (Meta)", "values": ["30", "40", "61"], "meaning": "▲ naik", "tone": "good"}]},
+     "insight": {"chip": "▲ Baik", "tone": "good", "apa": "Marketplace jadi channel paling menguntungkan minggu ini.",
+       "kenapa": "Katalog semua produk ROAS 9,8×. Angka dari Meta, belum dicocokkan seller center.",
+       "langkah": "Cocokkan dengan seller center, lalu naikkan budget katalog 20% tiap 3 hari."}},
+
+    {"type": "campaign", "kicker": "Marketplace · Per Campaign", "h1": "Semua ad set marketplace untung;", "h2": "katalog paling murah, CPA Rp18.200.",
+     "headers": ["Campaign · Ad set", "Spend", "Order", "Omzet", "CPA", "ROAS lalu → ini", "Keputusan"],
+     "widths": [2.75, 1.4, 0.75, 1.45, 1.05, 1.8, 1.89],
+     "rows": [
+       {"name": "General · Katalog", "sub": "Iklan katalog semua produk", "cells": ["Rp910.000", "50", "Rp8.900.000", "Rp18.200", "7,10× → 9,80×"], "decision": "Tambah"},
+       {"name": "General · Terlaris", "sub": "20 produk terlaris", "cells": ["Rp400.000", "18", "Rp2.700.000", "Rp22.200", "6,30× → 6,80×"], "decision": "Lanjut"},
+       {"name": "Creative Baru · Uji 1", "sub": "25 creative (5 iklan × 5)", "cells": ["Rp520.000", "9", "Rp1.300.000", "Rp57.800", "1,90× → 2,60×"], "decision": "Pantau"}],
+     "artinya": "semua ad set untung menurut Meta; creative baru paling mahal (CPA Rp57.800).",
+     "langkah": "naikkan katalog bertahap, kasih creative baru tiga hari lagi sebelum dipangkas."},
+
+    {"type": "chart", "kicker": "Website · Tanpa Event", "h1": "Tanpa event, website tetap tumbuh:", "h2": "omzet per hari tertinggi dalam 8 minggu.",
+     "chart": {"title": "Omzet website tanpa event per hari (Rp ribu) · per minggu", "categories": ["19 Jan", "26 Jan", "2 Feb", "9 Feb", "16 Feb", "23 Feb", "2 Mar", "9 Mar*"], "values": [210, 180, 160, 150, 190, 240, 320, 450]},
+     "artinya": "3 minggu berturut naik, dari Rp150.000 ke Rp450.000 per hari.", "catatan": "9–12 Mar baru 4 hari, angka masih bisa berubah."},
+
+    {"type": "why", "kicker": "Website · Kenapa", "h1": "Omzet website naik karena produk reguler,", "h2": "bukan cuma karena event.",
+     "problem": "Omzet website naik dari Rp1.050.000 ke Rp3.150.000 per minggu",
+     "rows": [
+       {"cause": "Produk reguler makin laku", "evidence": "Omzet reguler per hari naik dari Rp150.000 ke Rp450.000.", "status": "Terbukti"},
+       {"cause": "Checkout baru", "evidence": "Order dibayar naik dari 58% ke 76%.", "status": "Paling mungkin"},
+       {"cause": "Event bulan ini", "evidence": "30% omzet minggu lalu, tinggal 8% minggu ini.", "status": "Ikut membantu"}],
+     "conclusion": "kenaikan bukan cuma karena event. Pertahankan budget akun utama dan dorong produk reguler."},
+
+    {"type": "results", "kicker": "Website · Checkout", "h1": "Order dibayar naik ke 76% sejak checkout baru:", "h2": "expired turun dari 42 ke 24 per 100.",
+     "tiles": [{"label": "Dibayar 9–12 Mar", "value": "76%", "tone": "good"}, {"label": "Expired per 100", "value": "24", "tone": "good"}, {"label": "Target expired", "value": "≤ 25", "tone": "accent"}],
+     "chart": {"title": "Order yang dibayar per minggu (%)", "categories": ["16–22 Feb", "23 Feb–1 Mar", "2–8 Mar", "9–12 Mar"], "values": [55, 58, 70, 76], "format": "0\"%\""},
+     "insight": {"chip": "▲ Sedang improve", "tone": "good", "apa": "Lebih banyak order yang sampai dibayar.",
+       "kenapa": "Order dibayar 58% jadi 76%. Hasil 30 hari keluar 5 April.", "langkah": "Cek analytics untuk masuk keranjang dan checkout dibayar."}},
+
+    {"type": "lessons", "kicker": "Pelajaran · Yang Berhasil", "h1": "Yang berhasil minggu ini,", "h2": "dan cara memakainya lagi.",
+     "cards": [
+       {"value": "9,8×", "label": "ROAS katalog", "title": "Katalog paling jualan", "detail": "CPA Rp18.200. Next: naikkan budget bertahap."},
+       {"value": "76%", "label": "Order dibayar", "title": "Checkout jelas, orang bayar", "detail": "Naik dari 58%. Next: cek data 30 hari."},
+       {"value": "3×", "label": "Omzet reguler / hari", "title": "Produk reguler tumbuh", "detail": "Rp150.000 jadi Rp450.000 per hari. Next: dorong produk reguler."},
+       {"value": "Rp64.000", "label": "Biaya / lead B2B", "title": "Lead lebih murah", "detail": "Turun dari Rp98.000. Next: pertahankan iklan lead."}],
+     "footnote": "Pelajaran ini jadi dasar Top 5 prioritas di slide berikutnya."},
+
+    {"type": "priorities", "kicker": "Game Plan · Top 5 Prioritas", "h1": "Top 5 prioritas sampai rapat berikutnya:", "h2": "marketplace, website, UTM.",
+     "rows": [
+       {"title": "Naikkan budget katalog marketplace", "sub": "Sekarang ±Rp130.000 per hari, ROAS 9,8×. Naik 20% tiap 3 hari selama CPA ≤ Rp40.000.", "pic": "Tim Iklan", "deadline": "Sab 14 Mar", "success": "CPA ≤ Rp40.000"},
+       {"title": "Cocokkan marketplace Meta dengan seller center", "sub": "Omzet Meta Rp15.300.000 dicek sebelum budget naik besar.", "pic": "Tim Iklan", "deadline": "Sen 16 Mar", "success": "Selisih < 20%"},
+       {"title": "Stop Iklan Video Lama", "sub": "0 order dalam 3 minggu.", "pic": "Tim Iklan", "deadline": "Jum 13 Mar", "success": "Spend = 0"},
+       {"title": "Pasang UTM di semua iklan", "sub": "Supaya order bisa dihitung per campaign.", "pic": "Tim Iklan", "deadline": "Sen 16 Mar", "success": "Semua iklan punya UTM"},
+       {"title": "Evaluasi Creative Baru · Uji 1", "sub": "CPA Rp57.800, paling mahal. Dinilai lagi Senin.", "pic": "Tim Iklan", "deadline": "Sen 16 Mar", "success": "CPA ≤ Rp40.000 atau dipangkas"}]},
+
+    {"type": "decisions", "kicker": "Game Plan · Keputusan Rapat", "h1": "Tiga keputusan untuk rapat hari ini:", "h2": "marketplace, website, budget April.",
+     "cards": [
+       {"title": "Naikkan budget katalog", "do": "Prioritas 1–2: budget katalog +20% tiap 3 hari, setelah dicek seller center.", "watch": "CPA ≤ Rp40.000; ROAS ≥ 3×."},
+       {"title": "Rapikan akun utama website", "do": "Prioritas 3: stop Iklan Video Lama.", "watch": "ROAS akun utama ≥ 4×."},
+       {"title": "Budget iklan April", "do": "Tentukan budget marketplace dan website untuk April dari ROAS sekarang.", "watch": "ROAS marketplace ≥ 3×; website ≥ 4×."}],
+     "note": "Angka 9–12 Mar masih berjalan. Marketplace dari Meta, belum dicocokkan seller center."}
+  ]
+}

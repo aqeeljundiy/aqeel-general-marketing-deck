@@ -1,0 +1,13 @@
+{
+  "name": "CONTOH BRAND",
+  "font": "Arial",
+  "font_file": "/System/Library/Fonts/Supplemental/Arial.ttf",
+  "font_file_bold": "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+  "logo": null,
+  "footer_right": "Laporan Internal",
+  "colors": {
+    "accent": "1F3A8A", "ink": "121212", "muted": "5B6475", "soft": "E8EAF7",
+    "panel": "F4F6FA", "border": "E3E8F0", "line": "D5DEEC",
+    "good": "15803D", "good_bg": "E7F6EC", "bad": "C2410C", "bad_bg": "FCEDE6"
+  }
+}
